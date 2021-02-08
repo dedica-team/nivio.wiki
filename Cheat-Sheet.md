@@ -50,7 +50,7 @@
 
 ## Use labels on docker/k8s containers
 
-Nivio can use k8s and docker-compose files as input source. Prepend container labels with **"nivio."** in order to assign the values to item properties:
+Nivio can use k8s and docker-compose files as input source. Prepend container labels with **"nivio."** in order to assign the values to item properties and make sure to surround urls with double quotes.
 
 ```yaml
  services:
@@ -59,6 +59,6 @@ Nivio can use k8s and docker-compose files as input source. Prepend container la
           nivio.name: A nice name
           nivio.providedBy: "bar, baz"
           nivio.relations: "atarget, anotherTarget"
-          nivio.link.repo: "https://github.com/foo/bar"
+          nivio.link.github: "https://github.com/foo/bar"
 
 ```
