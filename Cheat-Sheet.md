@@ -6,7 +6,8 @@
     - identifier: blog-server
       name: Demo Blog
       type: webservice
-      shortName: blog
+      # assign to a group via the group identifier
+      group: content
       icon: https://s.w.org/style/images/about/WordPress-logotype-wmark.png
       version: 1.0
       software: Wordpress
@@ -14,10 +15,11 @@
       description: Company blog
       team: alphateam
       contact: alphateam@acme.io
+      # add a map/dictionary of links. github/gitlab have a special meaning and are parsed
       links:
         homepage: https://acme.io
-        repository: https://git.acme.io/blog-server
-      group: content
+        gitlab: https://gitlab.com/foo/blog-server
+        github: https://github.com/foo/blog-server
       visibility: public
       tags:
       - CMS
