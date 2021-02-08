@@ -24,7 +24,6 @@
       - UI
       networks:
       - content
-      machine: s
       scale: 5
       hostType: docker
       note: to be replaced
@@ -33,18 +32,11 @@
         - label: security
           status: red
           message: uses outdated version
-        - label: stability
-          status: green
-        - label: capability
-          status: yellow
-          message: needs finer control of content publishing like ACLs
+      # relations to other services
       relations:
       - description: hourly push KPI data
         target: kpi-dashboard
         format: json
-        type: dataflow
-      - description: in-app purchases
-        target: external-billing
         type: dataflow
       # same as relations, but points to identifiers of items this one is dependend of
       providedBy:
