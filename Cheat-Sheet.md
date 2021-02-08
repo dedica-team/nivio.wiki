@@ -47,3 +47,18 @@
       - wordpress-redis
 
 ```
+
+## Use labels on docker/k8s containers
+
+Nivio can use k8s and docker-compose files as input source. Prepend container labels with **"nivio."** in order to assign the values to item properties:
+
+```yaml
+ services:
+      foo:
+        labels:
+          nivio.name: A nice name
+          nivio.providedBy: "bar, baz"
+          nivio.relations: "atarget, anotherTarget"
+          nivio.link.repo: "https://github.com/foo/bar"
+
+```
